@@ -1,2 +1,2 @@
 # UCD-ElecSoc-Website
-An intergrated website for society's information, data and event materials. Build with Vercel, Next.js, Typescriptand Supabase.
+An integrated website for society's information, data and event materials. Built with Vercel, Next.js, TypeScript and Supabase.
